@@ -69,6 +69,7 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [Xiaohongshu (RED)](https://www.xiaohongshu.com/) - Where Chinese travellers share photos and itineraries; useful for deciding what a place is actually like.
 - [Dianping](https://www.dianping.com/) - Restaurant reviews by locals; the Chinese equivalent of Yelp.
 - [Meituan](https://www.meituan.com/) - Food delivery and local services.
+- [Shop in Hanzi (editorial)](https://shopinhanzi.com/en/) - Turn an English product name into Chinese search terms for Taobao and find phrases to ask sellers about sizes and colours.
 
 ## Cities and itineraries
 
@@ -82,6 +83,8 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [Time Out Beijing](https://www.timeout.com/beijing) and [Time Out Shanghai](https://www.timeout.com/shanghai) - What is on, where to eat and drink.
 - [The Beijinger](https://www.thebeijinger.com/) - English-language Beijing listings and expat news.
 - [Beijing municipal government (English)](https://english.beijing.gov.cn/) and [Shanghai municipal government (English)](https://english.shanghai.gov.cn/) - Official service information, transport and parks.
+- [Open Workshops (editorial)](https://open-workshops.wxuefeng.workers.dev/?place=China#browse) - Find hands-on workshops in China, from porcelain carving in Jingdezhen to bamboo weaving in Hangzhou, with fees and booking details.
+- [Parallel Post (editorial)](https://parallel-post.wxuefeng.workers.dev/) - Match your hometown with a place in China at a similar distance from the equator and discover a local speciality.
 
 ## Food and culture
 
@@ -89,6 +92,8 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [Omnivore's Cookbook](https://omnivorescookbook.com/) - Clear, well-tested Chinese recipes written for a home kitchen.
 - [Dianping](https://www.dianping.com/) - Read the local reviews before choosing a restaurant.
 - Local etiquette: ask at your hotel, or see [China Field Notes — dining etiquette (editorial)](https://en.trychina.one/guides/china-dining-etiquette/).
+- [Shelf Translator (editorial)](https://shelf-translator.wxuefeng.workers.dev/) - Search grocery labels by Chinese characters or pinyin to tell ingredients like light and dark soy sauce apart.
+- [Made Here China (editorial)](https://madeherechina.com/) - Explore a city map and short films about local specialities, from Liuzhou rice noodles to Jingdezhen porcelain.
 
 ## Health and safety
 
@@ -106,6 +111,7 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [AllSet Learning — Chinese Grammar Wiki](https://resources.allsetlearning.com/chinese/grammar/) - A sensible reference for grammar questions.
 - [MDBG](https://www.mdbg.net/chinese/dictionary) - Fast dictionary lookups and stroke order.
 - [Duolingo](https://www.duolingo.com/) - Gamified basics; good for building the habit, not for fluency.
+- [CDramaKey (editorial)](https://cdramakey.com/) - Look up family terms and court titles from Chinese dramas in hanzi, pinyin or English without plot spoilers.
 
 ## Work, study and long stays
 
@@ -114,6 +120,7 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [Expat.com — China guide](https://www.expat.com/en/guide/asia/china/) - Community-maintained guide for long-stay logistics.
 - [InterNations](https://www.internations.org/) - Expat community and meet-up networks in major cities.
 - [China Briefing](https://www.china-briefing.com/) - Business, tax and regulatory updates for people working in China.
+- [Pack & Quote (editorial)](https://packandquote.com/) - Compare per-piece and per-carton quotes from Chinese suppliers and draft follow-up questions in Chinese.
 
 ## Community
 
@@ -124,7 +131,7 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 
 ## From China Field Notes (editorial)
 
-> These are our own pages. We include them because they are the most current versions of the topics above; everything else on this list is independent.
+> We publish the guides below. Elsewhere in this list, **(editorial)** marks guides and tools we maintain.
 
 - [China visa-free and transit status](https://en.trychina.one/visa-tracker/) - Dated tracker, revised monthly.
 - [Who can enter China visa-free](https://en.trychina.one/guides/china-visa-free-entry-2026/) and [the 240-hour transit rules](https://en.trychina.one/guides/china-240-hour-visa-free-transit/) - The two schemes, explained step by step.
