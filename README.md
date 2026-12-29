@@ -101,6 +101,7 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [UK FCDO — China travel advice](https://www.gov.uk/foreign-travel-advice/china) - Current safety, entry and local-law advice.
 - [US State Department — China](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/China.html) - Consular advice and local contact details.
 - [IAMAT](https://www.iamat.org/) - International Association for Medical Assistance to Travellers: English-speaking clinic finding.
+- [China Care Catalog](https://chinacarecatalog.com/) - Free English-language directory for finding Beijing hospital campuses and international departments, with guides to checking passport registration requirements.
 - [Fit for Travel — China](<https://www.fitfortravel.nhs.uk/destinations/asia-(east)/china>) - NHS travel health advice, including malaria and altitude.
 - Emergency numbers: **110** police, **120** ambulance, **119** fire, **122** traffic. Say the address in Chinese if you can — a hotel card helps.
 
