@@ -47,6 +47,7 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [WeChat Pay](https://pay.weixin.qq.com/index.php/public/wechatpay_en) - The second wallet, and the one most mini-programs expect.
 - [Trip.com](https://www.trip.com/) - The foreigner-friendly booking platform for trains, flights and hotels.
 - [XE currency converter](https://www.xe.com/currencyconverter/) - Quick RMB conversions; rates move, and the wallet's rate is not the mid-market rate.
+- [China Atlas Fee Calculator](https://china-atlas.com/en/tools/fee-calculator/) - Estimates the 3% Alipay and WeChat Pay foreign-card fee above CNY 200 and departure tax refunds.
 
 ## Trains and transport
 
