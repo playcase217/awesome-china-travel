@@ -94,6 +94,7 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - Local etiquette: ask at your hotel, or see [China Field Notes — dining etiquette (editorial)](https://en.trychina.one/guides/china-dining-etiquette/).
 - [Shelf Translator (editorial)](https://shelf-translator.wxuefeng.workers.dev/#dish-guides) - Turn two Chinese dishes into one shopping list with Chinese labels, pinyin and English names for shared ingredients.
 - [Made Here China (editorial)](https://madeherechina.com/reads/) - Explore the craft behind Jingdezhen porcelain, the borrowed views of Suzhou gardens and the flavours of Anxi tea in illustrated stories with maps.
+- [Guangdong Local — Qingping Herbal Market guide](https://travel.guangdonglocal.com/guangzhou/herbal-market/) - A free English visitor guide to Guangzhou's Qingping herbal medicine market, covering how to get there, opening times and what things cost.
 
 ## Health and safety
 
