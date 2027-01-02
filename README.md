@@ -70,6 +70,7 @@ Maintained by [China Field Notes](https://en.trychina.one/). **Last reviewed: 16
 - [Dianping](https://www.dianping.com/) - Restaurant reviews by locals; the Chinese equivalent of Yelp.
 - [Meituan](https://www.meituan.com/) - Food delivery and local services.
 - [Shop in Hanzi (editorial)](https://shopinhanzi.com/en/) - Turn an English product name into Chinese search terms for Taobao and find phrases to ask sellers about sizes and colours.
+- [NoIDeSim China eSIM](https://www.noidesim.com/esim/china) - Travel eSIM data for China bought without an account or ID upload, paid in crypto.
 
 ## Cities and itineraries
 
